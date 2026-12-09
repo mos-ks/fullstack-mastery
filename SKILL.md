@@ -10,11 +10,10 @@ Production-grade stack choices from day one. Each decision below has a general d
 ## How to use this skill
 
 1. Gather the constraints that change answers before recommending anything (list below). Ask only for the ones you cannot infer from the repo or the conversation.
-2. Start from the default stack table. Defaults are chosen to fit together: Keycloak stores its data in Postgres, DBOS queues live in the app's Postgres, generated OpenAPI clients feed TanStack Query.
+2. If a stack variant in `references/stack-variants.md` matches the app, start from it; otherwise start from the default stack table. Fill what the variant leaves open from the default table. Defaults are chosen to fit together: Keycloak stores its data in Postgres, DBOS queues live in the app's Postgres, generated OpenAPI clients feed TanStack Query.
 3. For each decision that matters to this app, check its 'switch when' line. Open that decision's own file (linked from its table row) only when you need to deviate, compare options or cite sources, and say which constraint drove each deviation. Open only the decision files the task needs; most tasks need one to three.
-4. Pick the nearest stack variant if one fits and adjust from there instead of assembling picks one by one.
-5. For a new project, follow `references/playbook.md`, step by step. For a review or launch check, walk `references/production-checklist.md` and report gaps by severity: security and personal data first. When the app uses Keycloak, serves several languages, has not launched yet, ships its own updates, keeps backups, or lets a model call tools or read outside text, read the matching part of `references/field-lessons.md` too.
-6. Re-verify versions, licences and prices for anything time-sensitive before committing. This guide is dated; vendors relicense, get acquired and ship breaking majors.
+4. For a new project, follow `references/playbook.md`, step by step. For a review or launch check, walk `references/production-checklist.md` and report gaps by severity: security and personal data first. When the app uses Keycloak, serves several languages, has not launched yet, ships its own updates, keeps backups, or lets a model call tools or read outside text, read the matching part of `references/field-lessons.md` too.
+5. Re-verify versions, licences and prices for anything time-sensitive before committing. This guide is dated; vendors relicense, get acquired and ship breaking majors.
 
 ## Constraints that change answers
 
@@ -29,7 +28,7 @@ Production-grade stack choices from day one. Each decision below has a general d
 
 ## Default stack
 
-One line per decision. Each decision links to its own file with the full option comparison, every 'choose otherwise when', traps and sources; open only the files the task needs.
+One line per decision. Each decision links to its own file with the full option comparison, every 'choose otherwise when', traps and sources.
 
 ### Clients ([index](references/clients.md))
 
@@ -119,8 +118,6 @@ The reasons behind the defaults. When a pick and a principle seem to conflict, t
 12. **Defer what is cheap to add, avoid what is expensive to undo.** Kubernetes, Kafka, microservices, a vector database or a flag service can come later. Proprietary data models, licence traps and vendor-specific auth are hard to leave.
 
 ## Where to read more
-
-Open only what the task needs, usually one to three decision files from the tables above.
 
 | You need | Read |
 |---|---|

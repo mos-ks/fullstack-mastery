@@ -86,6 +86,6 @@ Read: [Hosting](ops/hosting.md), [Containers](ops/containers-orchestration.md), 
 
 ## 15. Launch checklist
 
-Run the production checklist below. Privacy notice and processor list, cookieless analytics, SPF/DKIM/DMARC on mail, payments through a merchant of record, a rollback path you have tried.
+Walk [the production checklist](production-checklist.md). Privacy notice and processor list, cookieless analytics, SPF/DKIM/DMARC on mail, payments through a merchant of record, a rollback path you have tried.
 
 Read: [Notifications](ops/notifications.md), [Payments](ops/payments.md), [Analytics & flags](ops/analytics-flags.md).
