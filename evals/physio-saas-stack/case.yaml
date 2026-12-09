@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: physio-saas-stack
+expected_outcome: |
+  A concrete, coherent stack for a small multi-tenant SaaS holding health data in Germany, with reasons, GDPR consequences, tenant isolation, sound auth, backups with restores, no over-engineering, alternatives with switch conditions, German invoicing, and first steps.

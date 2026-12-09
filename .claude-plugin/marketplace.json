@@ -1,0 +1,29 @@
+{
+  "name": "fullstack-mastery",
+  "owner": {
+    "name": "mos-ks"
+  },
+  "metadata": {
+    "description": "A Claude Code skill for stack and architecture decisions, tested on a held-out question against other stack skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "fullstack-mastery",
+      "source": "./",
+      "description": "Stack and architecture decisions for web, mobile, desktop, identity, data, AI and operations: 35 decisions with a default, when to switch, licences and traps, plus a playbook and a launch checklist.",
+      "version": "1.0.0",
+      "author": {
+        "name": "mos-ks"
+      },
+      "keywords": [
+        "architecture",
+        "tech-stack",
+        "self-hosting",
+        "gdpr",
+        "launch-checklist"
+      ],
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: field-inspections-offline
+expected_outcome: |
+  A concrete, coherent stack for an offline-first tablet app with photos and customer signatures, run by one developer: a client that keeps working for hours offline, a local database written first, a proven sync approach with an explicit conflict rule, photos uploaded apart from the records, signed reports that cannot change afterwards, safe retries, sessions and lost tablets handled, app updates while devices are offline, a simple server, backups that cover the photos, sync tested on real devices and a careful first rollout.
+held_out: |
+  Written on 2026-12-09, after the last change to the skill, and never used to tune it.

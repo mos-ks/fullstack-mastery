@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: launch-readiness-review
+expected_outcome: |
+  A prioritised launch review that finds the planted security and reliability problems in the compose file, env file and README, security first, with concrete fixes.
+context:
+  scaffold_script: place-files.sh

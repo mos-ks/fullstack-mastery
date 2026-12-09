@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: desktop-widget-llm-choices
+expected_outcome: |
+  A decisive, practical recommendation for the desktop framework and for LLM access, with the trade-offs and conditions that would flip each choice.
